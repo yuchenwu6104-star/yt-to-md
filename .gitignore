@@ -12,3 +12,6 @@ __pycache__/
 
 # 測試用暫存
 .claude/skills/invest/scripts/test_memo.md
+
+# podcast-video 輸出影片
+podcast-video/out/
