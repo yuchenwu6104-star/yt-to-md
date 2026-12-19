@@ -36,3 +36,5 @@ python3 podcast_to_video.py ep173.srt ep173.mp3 cover.png NotoSerifTC-Bold.otf �
 | `--fps` | 預設 30 |
 
 75 分鐘的音檔大約要 30 分鐘轉完。顏色、字級、版面位置都在腳本開頭的常數。
+
+交接給其他人／其他 Claude：看 [HANDOFF.md](HANDOFF.md)（完整規格、流程、坑）。
